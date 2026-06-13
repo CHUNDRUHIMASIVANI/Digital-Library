@@ -1,0 +1,170 @@
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* TOP NAVBAR */
+.top-navbar{
+  height: 80px;
+  background: #001f5b;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 30px;
+
+  color: white;
+}
+
+.top-navbar h2{
+  margin: 0;
+}
+
+.nav-links{
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a{
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* MAIN LAYOUT */
+.admin-container{
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+  width: 270px;
+  height: calc(100vh - 80px);
+
+  background: #0457a8;
+
+  position: fixed;
+
+  top: 80px;
+  left: 0;
+
+  padding-top: 20px;
+}
+
+.sidebar ul{
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li{
+  background: #2b6cb0;
+  margin: 15px;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+.sidebar a{
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* MAIN CONTENT */
+.main-content{
+
+  margin-left: 270px;
+
+  width: calc(100% - 270px);
+
+  height: calc(100vh - 80px);
+
+  background: linear-gradient(
+    90deg,
+    #031c2c,
+    #163845
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.dashboard-card{
+
+  width: 750px;
+
+  background: rgba(255,255,255,0.08);
+
+  padding: 35px;
+
+  border-radius: 20px;
+
+  backdrop-filter: blur(8px);
+
+  color: white;
+
+  text-align: center;
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* TABLE */
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th{
+  background: #0457a8;
+  color: white;
+  padding: 15px;
+}
+
+td{
+  background: rgba(255,255,255,0.9);
+  padding: 15px;
+  color: black;
+}
+.nav-links{
+
+  display: flex;
+
+  gap: 10px;
+
+  align-items: center;
+
+}
+
+.nav-links a,
+.nav-links button{
+  margin-top: 0px;
+
+height: 32px;
+
+  background: #2b6cb0;
+
+  color: white;
+
+  padding: 4px 10px;
+
+  border-radius: 5px;
+
+  text-decoration: none;
+
+  border: none;
+
+  cursor: pointer;
+
+  font-size: 13px;
+
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links button:hover{
+
+  background: #1e4e8c;
+}
